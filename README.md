@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✦ Hi, I'm Soomin ✦
+# Hi, I'm Soomin 👋🏻
 
 ### learning · building · exploring
 
@@ -8,40 +8,40 @@
 
 <br>
 
-![Web Development](https://img.shields.io/badge/Web_Development-B8A9C9?style=for-the-badge&logoColor=white)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-9785AD?style=for-the-badge&logoColor=white)
+![Web Development](https://img.shields.io/badge/Web%20Development-A998C5?style=for-the-badge&logoColor=white)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-75658F?style=for-the-badge&logoColor=white)
 
 </div>
 
 <br>
 
-## 🌙 About Me
+## 🪻 About Me
 
 I'm currently learning programming and exploring  
 **Web Development** and **Cybersecurity**.
 
-I love turning what I learn into real projects  
+I enjoy turning what I learn into real projects  
 and documenting my journey along the way.
 
 <br>
 
-## ✦ Currently Learning
+## ☁️ Currently Learning
 
-🌐 **Web Development**  
-🔐 **Cybersecurity**  
-🧠 **Data Structures & Algorithms**  
-💻 **Programming Fundamentals**
+- 🌐 Web Development
+- 🔐 Cybersecurity
+- 🧠 Data Structures & Algorithms
+- 💻 Programming Fundamentals
 
 <br>
 
-## 🛠 Tech I'm Learning
+## 🛠️ Tech I'm Learning
 
 <p>
-  <img src="https://img.shields.io/badge/C-B5A7C8?style=for-the-badge&logo=c&logoColor=white">
-  <img src="https://img.shields.io/badge/Python-9F8BB8?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/HTML-D0B8D8?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS-A99AC2?style=for-the-badge&logo=css&logoColor=white">
-  <img src="https://img.shields.io/badge/Git-88799D?style=for-the-badge&logo=git&logoColor=white">
+  <img src="https://img.shields.io/badge/C-A998C5?style=for-the-badge&logo=c&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-A998C5?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/HTML-C9BEE0?style=for-the-badge&logo=html5&logoColor=302B38">
+  <img src="https://img.shields.io/badge/CSS-C9BEE0?style=for-the-badge&logo=css&logoColor=302B38">
+  <img src="https://img.shields.io/badge/Git-75658F?style=for-the-badge&logo=git&logoColor=white">
 </p>
 
 <br>
@@ -53,7 +53,9 @@ and documenting my journey along the way.
 > A journaling web app designed to make reflection  
 > a little more positive and meaningful.
 
-`Web Development` · `AI Feedback` · `Personal Project`
+![Web App](https://img.shields.io/badge/Web%20App-EEEAF5?style=flat-square&logoColor=302B38)
+![Personal Project](https://img.shields.io/badge/Personal%20Project-C9BEE0?style=flat-square&logoColor=302B38)
+![In Progress](https://img.shields.io/badge/In%20Progress-A998C5?style=flat-square&logoColor=white)
 
 <br>
 
