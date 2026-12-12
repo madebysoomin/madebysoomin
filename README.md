@@ -3,7 +3,7 @@
 ## 🎀 Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-8B78A8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soomin-jang)
-[![Dreamhack](https://img.shields.io/badge/Dreamhack-#75658F?style=for-the-badge)](https://dreamhack.io/users/107437)
+[![Dreamhack](https://img.shields.io/badge/Dreamhack-75658F?style=for-the-badge)](https://dreamhack.io/users/107437)
 
 <br>
 
