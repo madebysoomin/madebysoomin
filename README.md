@@ -42,6 +42,7 @@ and documenting my journey along the way.
   <img src="https://img.shields.io/badge/HTML-C9BEE0?style=for-the-badge&logo=html5&logoColor=302B38">
   <img src="https://img.shields.io/badge/CSS-C9BEE0?style=for-the-badge&logo=css&logoColor=302B38">
   <img src="https://img.shields.io/badge/Git-75658F?style=for-the-badge&logo=git&logoColor=white">
+  <img src="https://img.shields.io/badge/Flask-5F506F?style=for-the-badge&logo=flask&logoColor=white">
 </p>
 
 <br>
