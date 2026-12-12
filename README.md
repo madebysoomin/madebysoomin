@@ -1,5 +1,12 @@
 <div align="center">
 
+## 🎀 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-9370DB?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soomin-jang)
+[![Dreamhack](https://img.shields.io/badge/Dreamhack-9370DB?style=for-the-badge)](https://dreamhack.io/users/107437)
+
+<br>
+
 # Hi, I'm Soomin 👋🏻
 
 ### learning · building · exploring
@@ -58,9 +65,3 @@ and documenting my journey along the way.
 ![Personal Project](https://img.shields.io/badge/Personal%20Project-C9BEE0?style=flat-square&logoColor=302B38)
 ![In Progress](https://img.shields.io/badge/In%20Progress-A998C5?style=flat-square&logoColor=white)
 
-<br>
-
-## 📖 Learning Journey
-
-```text
-learn → build → break → understand → build again
